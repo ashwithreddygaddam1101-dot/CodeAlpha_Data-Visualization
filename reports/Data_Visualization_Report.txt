@@ -1,0 +1,36 @@
+DATA VISUALIZATION REPORT
+
+Project Title: Netflix Data Visualization
+
+Objective:
+To transform Netflix dataset information into meaningful visualizations that help understand content distribution, growth trends, ratings, and country-wise availability.
+
+Visualizations Created:
+
+1. Content Distribution Pie Chart
+
+   * Shows the percentage of Movies and TV Shows available on Netflix.
+   * Movies dominate the platform content.
+
+2. Top 10 Countries Bar Chart
+
+   * Displays countries with the highest amount of Netflix content.
+   * United States and India contribute the most titles.
+
+3. Content Growth Line Chart
+
+   * Shows how Netflix content increased over the years.
+   * Significant growth is visible after 2015.
+
+4. Ratings Distribution Bar Chart
+
+   * Highlights the most common content ratings.
+   * TV-MA and TV-14 are the most frequent ratings.
+
+5. Top 10 Genres Bar Chart
+
+   * Shows the most common genres/categories on Netflix.
+   * Dramas and Documentaries appear most frequently.
+
+Conclusion:
+The visualizations reveal Netflix's strong focus on movies, rapid content expansion after 2015, dominance of content from the United States and India, and a large amount of mature-rated content. Visual analytics makes these trends easier to understand and communicate.
